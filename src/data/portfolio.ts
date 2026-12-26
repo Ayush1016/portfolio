@@ -58,7 +58,7 @@ export const PERSONAL_INFO = {
   githubHandle: 'github.com/Ayush1016',
   linkedinUrl: 'https://www.linkedin.com/in/ayushraj1610',
   linkedinHandle: 'linkedin.com/in/ayushraj1610',
-  resumePath: '/Ayush_Raj_GenAI_Engineer_Resume.pdf',
+  resumePath: '/Ayush_Raj_GenAI_Engineer_Resume.pdf?v=20261226',
   resumeFileName: 'Ayush_Raj_GenAI_Engineer_Resume.pdf',
 };
 
@@ -106,7 +106,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     title: 'Backend Engineering',
     description: 'Schema-validated async APIs, ORM migrations, and automated test suites',
-    skills: ['FastAPI', 'REST APIs', 'Pydantic v2', 'SQLAlchemy 2', 'Alembic', 'Pytest', 'Playwright'],
+    skills: ['FastAPI', 'Spring Boot', 'REST APIs', 'Pydantic v2', 'SQLAlchemy 2', 'Alembic', 'Pytest', 'Playwright'],
   },
   {
     title: 'Cloud & DevOps',
@@ -397,12 +397,14 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: 'Feb 2026 – Present',
     current: true,
     bullets: [
-      'Build RAG and LLM workflows for insurance claim use cases, retrieving policy knowledge and generating grounded, citation-backed answers.',
-      'Develop Python and FastAPI backend services using LangChain and LangGraph, with structured, schema-validated outputs.',
-      'Write SQL workflows and collaborate with engineering and business teams to deliver GenAI features on schedule.',
-      'Completed initial backend training in Java, Spring Boot, JDBC, Maven, and SQL, building relational database-backed applications.',
+      'Build agentic AI workflows for insurance claim processing—analyzing claim information, retrieving relevant policy knowledge, and recommending decisions with grounded, citation-backed reasons.',
+      'Develop LLM, RAG, LangChain, and LangGraph workflows and integrate them into Python and FastAPI backend services with structured, schema-validated outputs.',
+      'Investigate production issues through Java logs, SQL data, and backend behavior to diagnose root causes and support reliable claim-workflow execution.',
+      'Work with Java, Spring Boot, REST APIs, and SQL to build and maintain backend services alongside development and business teams.',
+      'Collaborate with cross-functional engineering and business stakeholders to gather requirements and deliver GenAI and backend features on schedule.',
+      'Completed TCS initial backend training in Java, Spring Boot, JDBC, Maven, and SQL, building relational database-backed backend applications.',
     ],
-    tags: ['Python', 'FastAPI', 'LangChain', 'LangGraph', 'RAG', 'LLMs', 'SQL', 'Java', 'Spring Boot'],
+    tags: ['Agentic AI', 'RAG', 'LLMs', 'LangChain', 'LangGraph', 'Python', 'FastAPI', 'Java', 'Spring Boot', 'REST APIs', 'SQL', 'JDBC', 'Maven'],
   },
 ];
 
