@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    overflow-x: hidden;
+  }
+
+  /* Hide native cursor only when PointerCursor is active on fine-pointer desktops */
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor [contenteditable='true'] {
+    cursor: text !important;
+  }
+}
+
+@layer utilities {
+  .pp-border {
+    @apply border-[#E1D8F0] dark:border-[#2D1B4D];
+  }
+
+  .pp-card {
+    @apply bg-[#FFFFFF] dark:bg-[#1B1030] border border-[#E1D8F0] dark:border-[#2D1B4D];
+  }
+
+  .pp-surface {
+    @apply bg-[#EFEAF7] dark:bg-[#12091F];
+  }
+
+  .pp-muted {
+    @apply text-[#5D4F73] dark:text-[#B9ADC9];
+  }
+
+  .pp-glow {
+    box-shadow: 0 0 42px -14px rgba(139, 53, 232, 0.38);
+  }
+
+  .pp-link {
+    position: relative;
+  }
+
+  .pp-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, #8B35E8, #B46BFF);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .pp-link:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .bg-subtle-dots {
+    background-image: radial-gradient(rgba(180, 107, 255, 0.14) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 53, 232, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 107, 255, 0.75);
+}
