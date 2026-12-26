@@ -1,5 +1,8 @@
 # Ayush Raj — Gen AI Engineer Portfolio
 
+- **Live Website:** [https://portfolio-seven-lilac-a3nmy33ti4.vercel.app](https://portfolio-seven-lilac-a3nmy33ti4.vercel.app)
+- **GitHub Repository:** [https://github.com/Ayush1016/portfolio](https://github.com/Ayush1016/portfolio)
+
 A modern, dark-first personal portfolio website showcasing **Ayush Raj's** work in Generative AI, Hybrid RAG, Agentic AI workflows (LangGraph & MCP), Document Intelligence, FastAPI backends, Docker optimization, and AWS cloud deployments.
 
 Built with **React 18**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide Icons**.
