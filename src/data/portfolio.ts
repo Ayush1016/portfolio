@@ -58,7 +58,7 @@ export const PERSONAL_INFO = {
   githubHandle: 'github.com/Ayush1016',
   linkedinUrl: 'https://www.linkedin.com/in/ayushraj1610',
   linkedinHandle: 'linkedin.com/in/ayushraj1610',
-  resumePath: '/Ayush_Raj_GenAI_Engineer_Resume.pdf?v=20261226',
+  resumePath: '/Ayush_Raj_GenAI_Engineer_Resume.pdf?v=20261226-2',
   resumeFileName: 'Ayush_Raj_GenAI_Engineer_Resume.pdf',
 };
 
